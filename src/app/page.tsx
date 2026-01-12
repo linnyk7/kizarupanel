@@ -8,7 +8,7 @@ export default function Home() {
         <KizaruLogo />
 
         <div className="mt-6 text-center">
-          <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+          <h1 className="font-headline text-6xl font-normal tracking-wider text-foreground sm:text-7xl">
             Kizaru Panel
           </h1>
           <p className="mx-auto mt-3 max-w-sm text-sm text-muted-foreground sm:text-base">
