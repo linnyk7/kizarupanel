@@ -8,7 +8,7 @@ export function KizaruLogo() {
         alt="Kizaru Logo"
         width={128}
         height={128}
-        className="h-32 w-32 rounded-full"
+        className="h-32 w-32 rounded-full object-cover"
       />
     </div>
   );
