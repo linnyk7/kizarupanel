@@ -4,7 +4,7 @@ import { KizaruPanel } from '@/components/kizaru-panel';
 export default function Home() {
   return (
     <div className="flex min-h-screen w-full flex-col items-center justify-start bg-background selection:bg-primary/20 selection:text-primary-foreground">
-      <main className="flex w-full max-w-lg flex-col p-4 pt-8 md:pt-12">
+      <main className="flex w-full max-w-5xl flex-col p-4 pt-8 md:pt-12">
         <KizaruLogo />
 
         <div className="mt-6 text-center">

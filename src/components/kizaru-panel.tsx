@@ -66,7 +66,7 @@ function FeatureToggle({
       <div className="flex items-center gap-4">
         <span
           className={cn(
-            'hidden w-20 text-right text-xs font-bold uppercase tracking-wider transition-all duration-300 sm:inline-block',
+            'w-20 text-right text-xs font-bold uppercase tracking-wider transition-all duration-300 sm:inline-block',
             isActive ? 'text-primary' : 'text-muted-foreground'
           )}
         >
